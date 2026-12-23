@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="160" viewBox="0 0 920 160" role="img" aria-labelledby="title desc">
+  <title id="title">OsderdaDev Software</title>
+  <desc id="desc">Osderda in white and Dev in a violet to cyan gradient, followed by Software.</desc>
+  <defs>
+    <linearGradient id="dev" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="0.52" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <text x="460" y="78" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">
+    <tspan fill="#f8fafc">Osderda</tspan><tspan fill="url(#dev)">Dev</tspan>
+  </text>
+  <rect x="340" y="98" width="240" height="3" rx="1.5" fill="url(#rule)"/>
+  <text x="460" y="137" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="8" fill="#94a3b8">SOFTWARE</text>
+</svg>

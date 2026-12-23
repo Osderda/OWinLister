@@ -1,0 +1,46 @@
+/build/
+/out/
+/.vs/
+/.gitt/
+/.winapp/
+/.winapp-tools/
+/devcert.pfx
+## Visual Studio and CMake
+.vs/
+out/
+gitt/
+CMakeUserPresets.json
+CMakeSettings.json
+*.sln
+*.suo
+*.user
+*.VC.db
+*.VC.VC.opendb
+ipch/
+
+## Windows build output
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.obj
+*.pch
+*.idb
+*.tlog/
+*.lastbuildstate
+
+## WinApp restore payload (restore from winapp.yaml)
+.winapp/
+
+## Local/editor/temp files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.old
+*.swp
+*.swo
+*.zip

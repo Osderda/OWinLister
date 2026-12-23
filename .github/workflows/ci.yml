@@ -1,0 +1,43 @@
+name: Windows build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: windows-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: ${{ matrix.preset }}
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        preset:
+          - x64-Debug
+          - x64-Release
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v6
+
+      - name: Set up WinApp CLI
+        uses: microsoft/setup-WinAppCli@v0.1
+
+      - name: Restore Windows App SDK packages
+        run: winapp restore
+        shell: pwsh
+
+      - name: Configure CMake preset
+        run: cmake --preset ${{ matrix.preset }}
+        shell: pwsh
+
+      - name: Build application
+        run: cmake --build --preset ${{ matrix.preset }} --target OWinLister
+        shell: pwsh
