@@ -26,7 +26,9 @@
 </p>
 
 ---
-
+<img src="https://osderdadev.com/_next/image?url=%2Fimages%2Fowinlister-ui.png&w=1080&q=75"/>
+<img src="https://osderdadev.com/_next/image?url=%2Fimages%2Fowinlister-details.png&w=1080&q=75"/>
+---
 OWinLister is a native Windows utility built with C++20 and WinUI 3. It helps you quickly find and inspect top-level windows, including hidden and tool windows, from one searchable list.
 
 > **Web Page:** [osderdadev.com/windowlister](https://osderdadev.com/windowlister) · **Report an issue:** [GitHub Issues](https://github.com/OsderdaDev/OWinLister/issues)

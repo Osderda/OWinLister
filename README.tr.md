@@ -26,7 +26,9 @@
 </p>
 
 ---
-
+<img src="https://osderdadev.com/_next/image?url=%2Fimages%2Fowinlister-ui.png&w=1080&q=75"/>
+<img src="https://osderdadev.com/_next/image?url=%2Fimages%2Fowinlister-details.png&w=1080&q=75"/>
+---
 OWinLister, C++20 ve WinUI 3 ile geliştirilen yerel bir Windows aracıdır. Gizli ve araç pencereleri dâhil üst düzey pencereleri tek bir aranabilir listede bulup incelemeni sağlar.
 
 > **Web Sayfa:** [osderdadev.com/windowlister](https://osderdadev.com/windowlister) · **Sorun bildir:** [GitHub Issues](https://github.com/OsderdaDev/OWinLister/issues)
