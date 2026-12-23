@@ -15,11 +15,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/OsderdaDev/OWinLister/stargazers"><img src="https://img.shields.io/github/stars/OsderdaDev/OWinLister?style=flat-square&color=8b5cf6" alt="GitHub stars" /></a>
-  <a href="https://github.com/OsderdaDev/OWinLister/network/members"><img src="https://img.shields.io/github/forks/OsderdaDev/OWinLister?style=flat-square&color=64748b" alt="GitHub forks" /></a>
-  <img src="https://hits.sh/github.com/OsderdaDev/OWinLister.svg?style=flat-square&label=repo%20views&color=06b6d4" alt="Repository views" />
+  <a href="https://github.com/Osderda/OWinLister/stargazers"><img src="https://img.shields.io/github/stars/Osderda/OWinLister?style=flat-square&color=8b5cf6" alt="GitHub stars" /></a>
+  <a href="https://github.com/Osderda/OWinLister/network/members"><img src="https://img.shields.io/github/forks/Osderda/OWinLister?style=flat-square&color=64748b" alt="GitHub forks" /></a>
+  <img src="https://hits.sh/github.com/Osderda/OWinLister.svg?style=flat-square&label=repo%20views&color=06b6d4" alt="Repository views" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-22c55e?style=flat-square" alt="MIT License" /></a>
-  <a href=".github/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/OsderdaDev/OWinLister/ci.yml?style=flat-square&label=Windows%20build" alt="Windows CI build status" /></a>
+  <a href=".github/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Osderda/OWinLister/ci.yml?style=flat-square&label=Windows%20build" alt="Windows CI build status" /></a>
   <img src="https://img.shields.io/badge/C%2B%2B-20-6b5ce7?style=flat-square" alt="C++20" />
   <img src="https://img.shields.io/badge/UI-WinUI%203-0078d4?style=flat-square" alt="WinUI 3" />
   <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-475569?style=flat-square" alt="Windows 10 and 11" />
